@@ -209,3 +209,171 @@ doi: 10.1109/CISIS.2012.132
 Abstract: Open source projects for example Eclipse and Fire fox have open source bug repositories. User reports bugs to these repositories. Users of these repositories are usually non-technical and cannot assign correct class to these bugs. Triaging of bugs, to developer, to fix them is a tedious and time consuming task. Developers are usually expert in particular areas. For example, few developers are expert in GUI and others are in java functionality. Assigning a particular bug to relevant developer could save time and would help to maintain the interest level of developers by assigning bugs according to their interest. However, assigning right bug to right developer is quite difficult for triager without knowing the actual class, the bug belongs to. In this research, we have classified the bugs in different labels on the basis of summary of the bug. Multinomial Naïve Bayes text classifier is used for classification purpose. For feature selection, Chi-Square and TFIDF algorithms were used. Using Naïve Bayes and Chi-square, we get average of 83 % accuracy.
 keywords: {data mining;pattern classification;program debugging;public domain software;text analysis;Eclipse;Firefox;TFIDF algorithm;bug triaging;chi-square algorithm;feature selection;multinomial naive Bayes text classifier;open source bug repositories;open source projects;software bug classification;Accuracy;Classification algorithms;Computer bugs;Data mining;Software;Testing;Training;Text mining;classification;feature extraction;open source software projects;software repositories;triaging},
 URL: http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6245635&isnumber=6245569
+
+
+# ACM
+
+* @inproceedings{Yin:2011:FBB:2025113.2025121,
+ author = {Yin, Zuoning and Yuan, Ding and Zhou, Yuanyuan and Pasupathy, Shankar and Bairavasundaram, Lakshmi},
+ title = {How Do Fixes Become Bugs?},
+ booktitle = {Proceedings of the 19th ACM SIGSOFT Symposium and the 13th European Conference on Foundations of Software Engineering},
+ series = {ESEC/FSE '11},
+ year = {2011},
+ isbn = {978-1-4503-0443-6},
+ location = {Szeged, Hungary},
+ pages = {26--36},
+ numpages = {11},
+ url = {http://doi.acm.org/10.1145/2025113.2025121},
+ doi = {10.1145/2025113.2025121},
+ acmid = {2025121},
+ publisher = {ACM},
+ address = {New York, NY, USA},
+ keywords = {bug fixing, human factor, incorrect fixes, software bugs, testing},
+} 
+
+Software bugs affect system reliability. When a bug is exposed in the field, developers need to fix them. Unfortunately, the bug-fixing process can also introduce errors, which leads to buggy patches that further aggravate the damage to end users and erode software vendors' reputation.
+
+This paper presents a comprehensive characteristic study on incorrect bug-fixes from large operating system code bases including Linux, OpenSolaris, FreeBSD and also a mature commercial OS developed and evolved over the last 12 years, investigating not only themistake patterns during bug-fixing but also the possible human reasons in the development process when these incorrect bug-fixes were introduced. Our major findings include: (1) at least 14.8%--24.4% of sampled fixes for post-release bugs in these large OSes are incorrect and have made impacts to end users. (2) Among several common bug types, concurrency bugs are the most difficult to fix correctly: 39% of concurrency bug fixes are incorrect. (3) Developers and reviewers for incorrect fixes usually do not have enough knowledge about the involved code. For example, 27% of the incorrect fixes are made by developers who have never touched the source code files associated with the fix. Our results provide useful guidelines to design new tools and also to improve the development process. Based on our findings, the commercial software vendor whose OS code we evaluated is building a tool to improve the bug fixing and code reviewing process.
+
+* BibTeX | EndNote | ACM Ref
+@inproceedings{Ayewah:2010:GFF:1831708.1831738,
+ author = {Ayewah, Nathaniel and Pugh, William},
+ title = {The Google FindBugs Fixit},
+ booktitle = {Proceedings of the 19th International Symposium on Software Testing and Analysis},
+ series = {ISSTA '10},
+ year = {2010},
+ isbn = {978-1-60558-823-0},
+ location = {Trento, Italy},
+ pages = {241--252},
+ numpages = {12},
+ url = {http://doi.acm.org/10.1145/1831708.1831738},
+ doi = {10.1145/1831708.1831738},
+ acmid = {1831738},
+ publisher = {ACM},
+ address = {New York, NY, USA},
+ keywords = {bug patterns, bugs, false positives, findbugs, java, software defects, software quality, static analysis},
+} 
+
+In May 2009, Google conducted a company wide FindBugs "fixit". Hundreds of engineers reviewed thousands of FindBugs warnings, and fixed or filed reports against many of them. In this paper, we discuss the lessons learned from this exercise, and analyze the resulting dataset, which contains data about how warnings in each bug pattern were classified. Significantly, we observed that even though most issues were flagged for fixing, few appeared to be causing any serious problems in production. This suggests that most interesting software quality problems were eventually found and fixed without FindBugs, but FindBugs could have found these problems early, when they are cheap to remediate. We compared this observation to bug trends observed in code snapshots from student projects.
+
+The full dataset from the Google fixit, with confidential details encrypted, will be published along with this paper.
+
+* @inproceedings{Kim:2013:APG:2486788.2486893,
+ author = {Kim, Dongsun and Nam, Jaechang and Song, Jaewoo and Kim, Sunghun},
+ title = {Automatic Patch Generation Learned from Human-written Patches},
+ booktitle = {Proceedings of the 2013 International Conference on Software Engineering},
+ series = {ICSE '13},
+ year = {2013},
+ isbn = {978-1-4673-3076-3},
+ location = {San Francisco, CA, USA},
+ pages = {802--811},
+ numpages = {10},
+ url = {http://dl.acm.org/citation.cfm?id=2486788.2486893},
+ acmid = {2486893},
+ publisher = {IEEE Press},
+ address = {Piscataway, NJ, USA},
+} 
+
+Patch generation is an essential software maintenance task because most software systems inevitably have bugs that need to be fixed. Unfortunately, human resources are often insufficient to fix all reported and known bugs. To address this issue, several automated patch generation techniques have been proposed. In particular, a genetic-programming-based patch generation technique, GenProg, proposed by Weimer et al., has shown promising results. However, these techniques can generate nonsensical patches due to the randomness of their mutation operations. To address this limitation, we propose a novel patch generation approach, Pattern-based Automatic program Repair (PAR), using fix patterns learned from existing human-written patches. We manually inspected more than 60,000 human-written patches and found there are several common fix patterns. Our approach leverages these fix patterns to generate program patches automatically. We experimentally evaluated PAR on 119 real bugs. In addition, a user study involving 89 students and 164 developers confirmed that patches generated by our approach are more acceptable than those generated by GenProg. PAR successfully generated patches for 27 out of 119 bugs, while GenProg was successful for only 16 bugs.
+
+* @inproceedings{Liang:2013:IPB:2491411.2491422,
+ author = {Liang, Guangtai and Wang, Qianxiang and Xie, Tao and Mei, Hong},
+ title = {Inferring Project-specific Bug Patterns for Detecting Sibling Bugs},
+ booktitle = {Proceedings of the 2013 9th Joint Meeting on Foundations of Software Engineering},
+ series = {ESEC/FSE 2013},
+ year = {2013},
+ isbn = {978-1-4503-2237-9},
+ location = {Saint Petersburg, Russia},
+ pages = {565--575},
+ numpages = {11},
+ url = {http://doi.acm.org/10.1145/2491411.2491422},
+ doi = {10.1145/2491411.2491422},
+ acmid = {2491422},
+ publisher = {ACM},
+ address = {New York, NY, USA},
+ keywords = {Project-specific bug patterns, incomplete fixes, sibling-bug detection},
+} 
+
+Lightweight static bug-detection tools such as FindBugs, PMD, Jlint, and Lint4j detect bugs with the knowledge of generic bug patterns (e.g., objects of java.io.InputStream are not closed in time after used). Besides generic bug patterns, different projects under analysis may have some project-specific bug patterns. For example, in a revision of the Xerces project, the class field "fDTDHandler" is dereferenced without proper null-checks, while it could actually be null at runtime. We name such bug patterns directly related to objects instantiated in specific projects as Project-Specific Bug Patterns (PSBPs). Due to lack of such PSBP knowledge, existing tools usually fail in effectively detecting most of this kind of bugs. We name bugs belonging to the same project and sharing the same PSBP as sibling bugs. If some sibling bugs are fixed in a fix revision but some others remain, we treat such fix as an incomplete fix. To address such incomplete fixes, we propose a PSBP-based approach for detecting sibling bugs and implement a tool called Sibling-Bug Detector (SBD). Given a fix revision, SBD first infers the PSBPs implied by the fix revision. Then, based on the inferred PSBPs, SBD detects their related sibling bugs in the same project. To evaluate SBD, we apply it to seven popular open-source projects. Among the 108 warnings reported by SBD, 63 of them have been confirmed as real bugs by the project developers, while two existing popular static detectors (FindBugs and PMD) cannot report most of them.
+
+* @inproceedings{Guo:2011:MBO:1958824.1958887,
+ author = {Guo, Philip J. and Zimmermann, Thomas and Nagappan, Nachiappan and Murphy, Brendan},
+ title = {"Not My Bug!" and Other Reasons for Software Bug Report Reassignments},
+ booktitle = {Proceedings of the ACM 2011 Conference on Computer Supported Cooperative Work},
+ series = {CSCW '11},
+ year = {2011},
+ isbn = {978-1-4503-0556-3},
+ location = {Hangzhou, China},
+ pages = {395--404},
+ numpages = {10},
+ url = {http://doi.acm.org/10.1145/1958824.1958887},
+ doi = {10.1145/1958824.1958887},
+ acmid = {1958887},
+ publisher = {ACM},
+ address = {New York, NY, USA},
+ keywords = {bug reassignment, bug tracking, bug triaging},
+} 
+
+Bug reporting/fixing is an important social part of the soft-ware development process. The bug-fixing process inher-ently has strong inter-personal dynamics at play, especially in how to find the optimal person to handle a bug report. Bug report reassignments, which are a common part of the bug-fixing process, have rarely been studied.
+
+In this paper, we present a large-scale quantitative and qualitative analysis of the bug reassignment process in the Microsoft Windows Vista operating system project. We quantify social interactions in terms of both useful and harmful reassignments. For instance, we found that reassignments are useful to determine the best person to fix a bug, contrary to the popular opinion that reassignments are always harmful. We categorized five primary reasons for reassignments: finding the root cause, determining ownership, poor bug report quality, hard to determine proper fix, and workload balancing. We then use these findings to make recommendations for the design of more socially-aware bug tracking systems that can overcome some of the inefficiencies we observed in our study.
+
+* @inproceedings{Naguib:2013:BRA:2487085.2487091,
+ author = {Naguib, Hoda and Narayan, Nitesh and Br\"{u}gge, Bernd and Helal, Dina},
+ title = {Bug Report Assignee Recommendation Using Activity Profiles},
+ booktitle = {Proceedings of the 10th Working Conference on Mining Software Repositories},
+ series = {MSR '13},
+ year = {2013},
+ isbn = {978-1-4673-2936-1},
+ location = {San Francisco, CA, USA},
+ pages = {22--30},
+ numpages = {9},
+ url = {http://dl.acm.org/citation.cfm?id=2487085.2487091},
+ acmid = {2487091},
+ publisher = {IEEE Press},
+ address = {Piscataway, NJ, USA},
+} 
+
+One question which frequently arises within the context of artifacts stored in a bug tracking repository is: who should work on this bug report? A number of approaches exist to semi-automatically identify and recommend developers, e.g. using machine learning techniques and social networking analysis. In this work, we propose a new approach for assignee recommendation leveraging user activities in a bug tracking repository. Within the bug tracking repository, an activity profile is created for each user from the history of all his activities (i.e. review, assign, and resolve). This profile, to some extent, indicates the users role, expertise, and involvement in this project. These activities influence and contribute to the identification and ranking of suitable assignees. In order to evaluate our work, we apply it to bug reports of three different projects. Our results indicate that the proposed approach is able to achieve an average hit ratio of 88%. Comparing this result to the LDA-SVMbased assignee recommendation technique, it was found that the proposed approach performs better.
+
+* @inproceedings{Jin:2012:ACF:2387880.2387902,
+ author = {Jin, Guoliang and Zhang, Wei and Deng, Dongdong and Liblit, Ben and Lu, Shan},
+ title = {Automated Concurrency-bug Fixing},
+ booktitle = {Proceedings of the 10th USENIX Conference on Operating Systems Design and Implementation},
+ series = {OSDI'12},
+ year = {2012},
+ isbn = {978-1-931971-96-6},
+ location = {Hollywood, CA, USA},
+ pages = {221--236},
+ numpages = {16},
+ url = {http://dl.acm.org/citation.cfm?id=2387880.2387902},
+ acmid = {2387902},
+ publisher = {USENIX Association},
+ address = {Berkeley, CA, USA},
+} 
+
+Concurrency bugs are widespread in multithreaded programs. Fixing them is time-consuming and error-prone. We present CFix, a system that automates the repair of concurrency bugs. CFix works with a wide variety of concurrency-bug detectors. For each failure-inducing interleaving reported by a bug detector, CFix first determines a combination of mutual-exclusion and order relationships that, once enforced, can prevent the buggy interleaving. CFix then uses static analysis and testing to determine where to insert what synchronization operations to force the desired mutual-exclusion and order relationships, with a best effort to avoid deadlocks and excessive performance losses. CFix also simplifies its own patches by merging fixes for related bugs.
+
+Evaluation using four different types of bug detectors and thirteen real-world concurrency-bug cases shows that CFix can successfully patch these cases without causing deadlocks or excessive performance degradation. Patches automatically generated by CFix are of similar quality to those manually written by developers.
+
+* @inproceedings{Sahoo:2010:ESR:1806799.1806870,
+ author = {Sahoo, Swarup Kumar and Criswell, John and Adve, Vikram},
+ title = {An Empirical Study of Reported Bugs in Server Software with Implications for Automated Bug Diagnosis},
+ booktitle = {Proceedings of the 32Nd ACM/IEEE International Conference on Software Engineering - Volume 1},
+ series = {ICSE '10},
+ year = {2010},
+ isbn = {978-1-60558-719-6},
+ location = {Cape Town, South Africa},
+ pages = {485--494},
+ numpages = {10},
+ url = {http://doi.acm.org/10.1145/1806799.1806870},
+ doi = {10.1145/1806799.1806870},
+ acmid = {1806870},
+ publisher = {ACM},
+ address = {New York, NY, USA},
+ keywords = {bug characteristics, bug reports, network servers, testing},
+}
+
+Reproducing bug symptoms is a prerequisite for performing automatic bug diagnosis. Do bugs have characteristics that ease or hinder automatic bug diagnosis? In this paper, we conduct a thorough empirical study of several key characteristics of bugs that affect reproducibility at the production site. We examine randomly selected bug reports of six server applications and consider their implications on automatic bug diagnosis tools. Our results are promising. From the study, we find that nearly 82% of bug symptoms can be reproduced deterministically by re-running with the same set of inputs at the production site. We further find that very few input requests are needed to reproduce most failures; in fact, just one input request after session establishment suffices to reproduce the failure in nearly 77% of the cases. We describe the implications of the results on reproducing software failures and designing automated diagnosis tools for production runs.
+
+* 
