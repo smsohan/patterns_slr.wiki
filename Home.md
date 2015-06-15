@@ -213,6 +213,8 @@ URL: http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6245635&isnumber=62
 
 # ACM
 
+http://dl.acm.org.ezproxy.lib.ucalgary.ca/results.cfm?CFID=683661398&CFTOKEN=10128266&adv=1&COLL=DL&DL=ACM&termzone=Abstract&allofem=software+bug+pattern&anyofem=&noneofem=&peoplezone=Name&people=&peoplehow=and&keyword=&keywordhow=AND&affil=&affilhow=AND&pubin=&pubinhow=and&pubby=&pubbyhow=OR&since_year=&before_year=&pubashow=OR&sponsor=&sponsorhow=AND&confdate=&confdatehow=OR&confloc=&conflochow=OR&isbnhow=OR&isbn=&doi=&ccs=&subj=&Go.x=41&Go.y=8
+
 * @inproceedings{Yin:2011:FBB:2025113.2025121,
  author = {Yin, Zuoning and Yuan, Ding and Zhou, Yuanyuan and Pasupathy, Shankar and Bairavasundaram, Lakshmi},
  title = {How Do Fixes Become Bugs?},
