@@ -25,21 +25,22 @@ Poster presentations, abstract only workshop proposals, or papers that matched t
 
 # Classification Based on Keywording of Abstracts
 
-* Where patterns in software engineering have been used related to bugs?
+## Where patterns in software engineering have been used related to bugs?
 
-a) Analyzing bug patterns based on case studies
-b) detecting bugs from source code, commit histories and based on programming language features, 
-c) classification of bugs, finding severity, duplicates, 
-d) suggesting assignees, 
-e) generating automatic patches
+1. Analyzing bug patterns based on case studies
+2. detecting bugs from source code, commit histories and based on programming language features, 
+3. classification of bugs, finding severity, duplicates, 
+4. suggesting assignees, 
+5. generating automatic patches
 
-* How these bug patterns were established?
+## How these bug patterns were established?
 
-a) case study driven, b) automated tools
+1. case study driven
+2. automated tools
 
-* What is known about the impact of these bug patterns?
+## What is known about the impact of these bug patterns?
 
-a) studies show a faster detection of bugs using automated tools
-b) studies show efficient bug assignments
-c) studies show efficient bug fixes
+1. studies show a faster detection of bugs using automated tools
+2. studies show efficient bug assignments
+3. studies show efficient bug fixes
 
