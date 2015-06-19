@@ -32,7 +32,7 @@ Poster presentations, abstract only workshop proposals, or papers that matched t
 3. Detection: bugs based on programming language features
 4. Classification: type of bugs 
 5. Classification: severity of bugs
-6. Classification: severity of bugs 
+6. Classification: duplicate or related bugs
 3. Remediation: suggesting assignees
 4. Remediation: generating patch fixes
 
