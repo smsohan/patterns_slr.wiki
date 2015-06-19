@@ -5,5 +5,5 @@
 3. What is known about the impact of these bug patterns?
 
 # Search Terms
-"Software Bug Patterns"
-"Software Defect Patterns"
+* "Software Bug Patterns"
+* "Software Defect Patterns"
