@@ -25,6 +25,12 @@ Poster presentations, abstract only workshop proposals, or papers that matched t
 
 # Classification Based on Keywording of Abstracts
 
+1. Understanding: Papers that discuss the different bug patterns 
+2. Detection: Papers that discuss how to detect the bug patterns. Techniques include: static code analysis, machine learning based techniques, analysis of code commit histories
+3. Classification: Papers that discuss how to classify bug reports. Techniques include: clustering algorithms, text based classifiers.
+4. Assignment: Papers that discuss how to select an assignee for a bug. Techniques include: machine learning techniques based on historical data on code commits
+5. Remediation: Papers that discuss how to fix a bug. Techniques include: known solutions for fixes based on known bug patterns, machine learning techniques based on historical fixes.
+
 ## Where patterns in software engineering have been used related to bugs?
 
 1. Detection: bugs from source code
