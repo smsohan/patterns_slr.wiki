@@ -25,7 +25,7 @@ Poster presentations, abstract only workshop proposals, or papers that matched t
 
 # Classification Based on Keywording of Abstracts
 
-1. Understanding: Papers that discuss the different bug patterns 
+1. Understanding: Papers that discuss the different bug patterns based on case studies.
 2. Detection: Papers that discuss how to detect the bug patterns. Techniques include: static code analysis, machine learning based techniques, analysis of code commit histories
 3. Classification: Papers that discuss how to classify bug reports. Techniques include: clustering algorithms, text based classifiers.
 4. Assignment: Papers that discuss how to select an assignee for a bug. Techniques include: machine learning techniques based on historical data on code commits
