@@ -27,7 +27,7 @@ Poster presentations, abstract only workshop proposals, or papers that matched t
 
 * Where patterns in software engineering have been used related to bugs?
 
-a) Analyzing bug patterns, 
+a) Analyzing bug patterns based on case studies
 b) detecting bugs from source code, commit histories and based on programming language features, 
 c) classification of bugs, finding severity, duplicates, 
 d) suggesting assignees, 
