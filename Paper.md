@@ -23,6 +23,9 @@ Papers that appeared in the search results and mentioned the use of pattern in t
 
 Poster presentations, abstract only workshop proposals, or papers that matched the terms but used the term pattern outside of the context of software bugs.
 
+# Primarily Selected Papers
+
+The papers and their abstracts are [here](https://github.com/smsohan/patterns_slr/wiki)
 # Classification Based on Keywording of Abstracts
 
 1. Understanding: Papers that discuss the different bug patterns based on case studies.
