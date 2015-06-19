@@ -48,6 +48,8 @@ The patterns are established by analyzing historical data from bug and source co
 
 ## What is known about the impact of these bug patterns?
 
+These patterns have impact on the following:
+
 1. Automated Tools: to detect bugs faster, cheaper
 2. Automated Tools: to suggest bug assignees efficiently
 3. Automated Tools: to generate patches for bug fixes
