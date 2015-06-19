@@ -38,9 +38,11 @@ Poster presentations, abstract only workshop proposals, or papers that matched t
 
 ## How these bug patterns were established?
 
-5 Case study papers are selected that discuss the detection, classification, assignment, and fixing patterns for different types of bugs by looking at historical data from bug and source code repositories.
+The patterns are established by analyzing historical data from bug and source code repositories. The analyzed data include both open source and commercial closed-source projects. The case studies also compare different pattern based bug detection tools and techniques.
 
 ## What is known about the impact of these bug patterns?
+
+1. Tool development:
 
 1. studies show a faster detection of bugs using automated tools
 2. studies show efficient bug assignments
