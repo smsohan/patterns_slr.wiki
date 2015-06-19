@@ -378,4 +378,102 @@ Evaluation using four different types of bug detectors and thirteen real-world c
 
 Reproducing bug symptoms is a prerequisite for performing automatic bug diagnosis. Do bugs have characteristics that ease or hinder automatic bug diagnosis? In this paper, we conduct a thorough empirical study of several key characteristics of bugs that affect reproducibility at the production site. We examine randomly selected bug reports of six server applications and consider their implications on automatic bug diagnosis tools. Our results are promising. From the study, we find that nearly 82% of bug symptoms can be reproduced deterministically by re-running with the same set of inputs at the production site. We further find that very few input requests are needed to reproduce most failures; in fact, just one input request after session establishment suffices to reproduce the failure in nearly 77% of the cases. We describe the implications of the results on reproducing software failures and designing automated diagnosis tools for production runs.
 
-* 
+* @inproceedings{Vakilian:2011:KTD:2048147.2048167,
+ author = {Vakilian, Mohsen and Negara, Stas and Tasharofi, Samira and Johnson, Ralph E.},
+ title = {Keshmesh: A Tool for Detecting and Fixing Java Concurrency Bug Patterns},
+ booktitle = {Proceedings of the ACM International Conference Companion on Object Oriented Programming Systems Languages and Applications Companion},
+ series = {OOPSLA '11},
+ year = {2011},
+ isbn = {978-1-4503-0942-4},
+ location = {Portland, Oregon, USA},
+ pages = {39--40},
+ numpages = {2},
+ url = {http://doi.acm.org/10.1145/2048147.2048167},
+ doi = {10.1145/2048147.2048167},
+ acmid = {2048167},
+ publisher = {ACM},
+ address = {New York, NY, USA},
+ keywords = {bug, concurrency, detector, fixer, parallelism, pattern, program analysis, static analysis},
+} 
+
+Developing concurrent software is error prone. Others have cataloged common bug patterns in concurrent Java programs. But, there are no tools for detecting complex concurrency bug patterns accurately, and concurrent programs are full of similar bugs. We have been developing a tool called Keshmesh for detecting complex concurrency bug patterns in Java programs statically. Keshmesh is the first tool that accurately detects a few of the top concurrency bug patterns of the SEI CERT catalog [3] and suggests automated fixers for some of them. Keshmesh is fast enough to be used interactively, produces few false alarms and helps Java programmers to quickly find and fix common concurrency bug patterns in their programs.
+
+* @inproceedings{Hovemeyer:2004:FBE:1028664.1028717,
+ author = {Hovemeyer, David and Pugh, William},
+ title = {Finding Bugs is Easy},
+ booktitle = {Companion to the 19th Annual ACM SIGPLAN Conference on Object-oriented Programming Systems, Languages, and Applications},
+ series = {OOPSLA '04},
+ year = {2004},
+ isbn = {1-58113-833-4},
+ location = {Vancouver, BC, CANADA},
+ pages = {132--136},
+ numpages = {5},
+ url = {http://doi.acm.org/10.1145/1028664.1028717},
+ doi = {10.1145/1028664.1028717},
+ acmid = {1028717},
+ publisher = {ACM},
+ address = {New York, NY, USA},
+ keywords = {bug checkers, bug patterns, bugs, static analysis},
+} 
+Many techniques have been developed over the years to automatically find bugs in software. Often, these techniques rely on formal methods and sophisticated program analysis. While these techniques are valuable, they can be difficult to apply, and they aren't always effective in finding real bugs.
+
+<i>Bug patterns</i> are code idioms that are often errors. We have implemented automatic detectors for a variety of bug patterns found in Java programs. In this extended abstract<sup>1</sup>, we describe how we have used bug pattern detectors to find serious bugs in several widely used Java applications and libraries. We have found that the effort required to implement a bug pattern detector tends to be low, and that even extremely simple detectors find bugs in real applications.
+
+From our experience applying bug pattern detectors to real programs, we have drawn several interesting conclusions. First, we have found that even well tested code written by experts contains a surprising number of obvious bugs. Second, Java (and similar languages) have many language features and APIs which are prone to misuse. Finally, that simple automatic techniques can be effective at countering the impact of both ordinary mistakes and misunderstood language features.
+
+* @phdthesis{Kim:2006:ABP:1237392,
+ author = {Kim, Sunghun},
+ advisor = {Whitehead,Jr., E. James},
+ title = {Adaptive Bug Prediction by Analyzing Project History},
+ year = {2006},
+ isbn = {978-0-542-83718-0},
+ note = {AAI3229992},
+ publisher = {University of California at Santa Cruz},
+ address = {Santa Cruz, CA, USA},
+} 
+
+Finding and fixing software bugs is difficult, and many developers put significant effort into finding and fixing them. A project's software change history records the change that introduces a bug and the change that subsequently fixes it. This bug-introducing and bug-fix experience can be used to predict future bugs. This dissertation presents two bug prediction algorithms that adaptively analyze a project's change history: bug cache and change classification.
+The basic assumption of the bug cache approach is that the bugs do not occur in isolation, but rather in a burst of several related bugs. The bug cache exploits this locality by caching locations that are likely to have bugs. By consulting the bug cache, a developer can detect locations likely to be fault prone. This is useful for prioritizing verification and validation resources on the most bug prone files, functions, or methods. An evaluation of seven open source projects with more than 200,000 revisions shows that the bug cache selects 10% of the source code files; these files account for 73%--95% of future bugs.
+
+The change classification approach learns from previous buggy change patterns using two machine learning algorithms, Naïve Bayes and Support Vector Machine. After training on buggy change patterns, it predicts new unknown changes as either buggy or clean. As soon as changes are made, developers can use the predicted information to inspect the new changes, which are an average of 20 lines of code. After training on 12 open source projects, the change classification approach can, on average, classify buggy changes with 78% accuracy and 65% buggy change recall.
+
+By leveraging project history and learning the unique bug patterns of each project, both approaches can be used to find locations of bugs. This information can be used to increase software quality and reduce software development cost.
+
+* @inproceedings{Kim:2006:MBF:1181775.1181781,
+ author = {Kim, Sunghun and Pan, Kai and Whitehead,Jr., E. E. James},
+ title = {Memories of Bug Fixes},
+ booktitle = {Proceedings of the 14th ACM SIGSOFT International Symposium on Foundations of Software Engineering},
+ series = {SIGSOFT '06/FSE-14},
+ year = {2006},
+ isbn = {1-59593-468-5},
+ location = {Portland, Oregon, USA},
+ pages = {35--45},
+ numpages = {11},
+ url = {http://doi.acm.org/10.1145/1181775.1181781},
+ doi = {10.1145/1181775.1181781},
+ acmid = {1181781},
+ publisher = {ACM},
+ address = {New York, NY, USA},
+ keywords = {bug, bug finding tool, fault, fix, patterns, prediction},
+} 
+
+The change history of a software project contains a rich collection of code changes that record previous development experience. Changes that fix bugs are especially interesting, since they record both the old buggy code and the new fixed code. This paper presents a bug finding algorithm using bug fix memories: a project-specific bug and fix knowledge base developed by analyzing the history of bug fixes. A bug finding tool, BugMem, implements the algorithm. The approach is different from bug finding tools based on theorem proving or static model checking such as Bandera, ESC/Java, FindBugs, JLint, and PMD. Since these tools use pre-defined common bug patterns to find bugs, they do not aim to identify project-specific bugs. Bug fix memories use a learning process, so the bug patterns are project-specific, and project-specific bugs can be detected. The algorithm and tool are assessed by evaluating if real bugs and fixes in project histories can be found in the bug fix memories. Analysis of five open source projects shows that, for these projects, 19.3%-40.3% of bugs appear repeatedly in the memories, and 7.9%-15.5% of bug and fix pairs are found in memories. The results demonstrate that project-specific bug fix patterns occur frequently enough to be useful as a bug detection technique. Furthermore, for the bug and fix pairs, it is possible to both detect the bug and provide a strong suggestion for the fix. However, there is also a high false positive rate, with 20.8%-32.5% of non-bug containing changes also having patterns found in the memories. A comparison of BugMem with a bug finding tool, PMD, shows that the bug sets identified by both tools are mostly exclusive, indicating that BugMem complements other bug finding tools.
+
+* @inproceedings{Shen:2008:XEF:1512475.1512490,
+ author = {Shen, Haihao and Zhang, Sai and Zhao, Jianjun and Fang, Jianhong and Yao, Shiyuan},
+ title = {XFindBugs: EXtended FindBugs for AspectJ},
+ booktitle = {Proceedings of the 8th ACM SIGPLAN-SIGSOFT Workshop on Program Analysis for Software Tools and Engineering},
+ series = {PASTE '08},
+ year = {2008},
+ isbn = {978-1-60558-382-2},
+ location = {Atlanta, Georgia},
+ pages = {70--76},
+ numpages = {7},
+ url = {http://doi.acm.org/10.1145/1512475.1512490},
+ doi = {10.1145/1512475.1512490},
+ acmid = {1512490},
+ publisher = {ACM},
+ address = {New York, NY, USA},
+} 
+
+Aspect-oriented software development (AOSD) is gaining popularity with the wider adoption of languages such as AspectJ. However, though the state-of-the-art aspect-oriented programming environment (such as AJDT in the Eclipse IDE) provides powerful capabilities to check the syntactic or grammar errors in AspectJ programs, it fails to detect potential semantic defects in aspect-oriented software systems. In this paper, we present XFindBugs, an eXtended FindBugs for AspectJ, to help programmers find potential bugs in AspectJ applications through static analysis. XFindBugs supports 17 bug patterns to cover common error-prone features in an aspect-oriented system, and integrates the corresponding bug detectors into the FindBugs framework. We evaluate XFindBugs on a number of large-scale open source AspectJ projects (306,800 LOC in total). In our evaluation, XFindBugs confirms 7 reported bugs and finds 257 previously unknown defects. Our experiment also indicates that the bug patterns supported in XFindBugs exist in real-world software systems, even for mature applications by experienced programmers.
