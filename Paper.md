@@ -32,7 +32,7 @@ Poster presentations, abstract only workshop proposals, or papers that matched t
 3. Detection: bugs based on programming language features
 4. Classification: type of bugs 
 5. Classification: severity of bugs
-6. Classification: duplicate or related bugs
+6. Classification: potentially duplicate bugs
 3. Remediation: suggesting assignees
 4. Remediation: generating patch fixes
 
@@ -42,9 +42,6 @@ The patterns are established by analyzing historical data from bug and source co
 
 ## What is known about the impact of these bug patterns?
 
-1. Tool development:
-
-1. studies show a faster detection of bugs using automated tools
-2. studies show efficient bug assignments
-3. studies show efficient bug fixes
-
+1. Automated Tools: to detect bugs faster, cheaper
+2. Automated Tools: to suggest bug assignees efficiently
+3. Automated Tools: to generate patches for bug fixes
