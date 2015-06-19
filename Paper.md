@@ -45,3 +45,4 @@ The patterns are established by analyzing historical data from bug and source co
 1. Automated Tools: to detect bugs faster, cheaper
 2. Automated Tools: to suggest bug assignees efficiently
 3. Automated Tools: to generate patches for bug fixes
+4. Programming environment selection: impact of a programming environment such as language, concurrency on potential bugs
