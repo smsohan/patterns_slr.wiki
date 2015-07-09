@@ -9,8 +9,8 @@ http://ieeexplore.ieee.org.ezproxy.lib.ucalgary.ca/search/searchresult.jsp?newse
 * Howden, W.E., "Software test selection patterns and elusive bugs," Computer Software and Applications Conference, 2005. COMPSAC 2005. 29th Annual International , vol.2, no., pp.25,32 Vol. 2, 26-28 July 2005
 doi: 10.1109/COMPSAC.2005.122
 
-Talks about patterns of test cases, instead of patterns of bugs. Not relevant.
-PASTA Pattern. Where model based testing is defined in terms of patterns.
+_Talks about patterns of test cases, instead of patterns of bugs. Not relevant._
+_PASTA Pattern. Where model based testing is defined in terms of patterns._
 
 
 Abstract: Traditional white and black box testing methods are effective in revealing many kinds of defects, but the more elusive bugs slip past them. Model-based testing incorporates additional application concepts in the selection of tests, which may provide more refined bug detection, but does not go far enough. Test selection patterns identify defect-oriented contexts in a program. They also identify suggested tests for risks associated with a specified context. A context and its risks is a kind of conceptual trap designed to corner a bug. The suggested tests will find the bug if it has been caught in the trap.
@@ -21,6 +21,15 @@ URL: http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=1508074&isnumber=32
 
 * Bissyande, T.F.; Thung, F.; Shaowei Wang; Lo, D.; Lingxiao Jiang; Reveillere, L., "Empirical Evaluation of Bug Linking," Software Maintenance and Reengineering (CSMR), 2013 17th European Conference on , vol., no., pp.89,98, 5-8 March 2013
 doi: 10.1109/CSMR.2013.19
+
+_Linkage between bug tracker and code repository. ReLink evaluation to see if bug and code could be linked on 12000 bugs for 10 programs. Uses similarity metrics 50% better. Provides a dataset of bugs and connected commits. Finds direct links when bug numbers are found on commits. 2nd pass tries to find missing links. Uses time, developer/owner, text similarity (VSM)
+
+ReLink -> links when explicit links present, 100%. partial -> bad, more training has little impact, bad cross-project accuracy, better than regular IR without time and people heuristics, false negatives with heuristics, false positives with text similarity.
+
+Overall high precision (accurate when it finds something) and low recall (doesn't find all). 
+_
+
+
 Abstract: To collect software bugs found by users, development teams often set up bug trackers using systems such as Bugzilla. Developers would then fix some of the bugs and commit corresponding code changes into version control systems such as svn or git. Unfortunately, the links between bug reports and code changes are missing for many software projects as the bug tracking and version control systems are often maintained separately. Yet, linking bug reports to fix commits is important as it could shed light into the nature of bug fixing processes and expose patterns in software management. Bug linking solutions, such as ReLink, have been proposed. The demonstration of their effectiveness however faces a number of issues, including a reliability issue with their ground truth datasets as well as the extent of their measurements. We propose in this study a benchmark for evaluating bug linking solutions. This benchmark includes a dataset of about 12,000 bug links from 10 programs. These true links between bug reports and their fixes have been provided during bug fixing processes. We designed a number of research questions, to assess both quantitatively and qualitatively the effectiveness of a bug linking tool. Finally, we apply this benchmark on ReLink to report the strengths and limitations of this bug linking tool.
 keywords: {program debugging;software engineering;Bugzilla system;ReLink solution;bug linking empirical evaluation;bug linking tool;bug tracking system;code change;ground truth dataset;software bug collection;software management;software project;version control system;Benchmark testing;Computer bugs;Control systems;Information retrieval;Joining processes;Software;Training data;Bug Linking;ReLink;benchmark;empirical evaluation;missing links},
 URL: http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6498458&isnumber=6498434
