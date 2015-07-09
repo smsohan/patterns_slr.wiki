@@ -9,6 +9,10 @@ http://ieeexplore.ieee.org.ezproxy.lib.ucalgary.ca/search/searchresult.jsp?newse
 * Howden, W.E., "Software test selection patterns and elusive bugs," Computer Software and Applications Conference, 2005. COMPSAC 2005. 29th Annual International , vol.2, no., pp.25,32 Vol. 2, 26-28 July 2005
 doi: 10.1109/COMPSAC.2005.122
 
+Talks about patterns of test cases, instead of patterns of bugs. Not relevant.
+PASTA Pattern. Where model based testing is defined in terms of patterns.
+
+
 Abstract: Traditional white and black box testing methods are effective in revealing many kinds of defects, but the more elusive bugs slip past them. Model-based testing incorporates additional application concepts in the selection of tests, which may provide more refined bug detection, but does not go far enough. Test selection patterns identify defect-oriented contexts in a program. They also identify suggested tests for risks associated with a specified context. A context and its risks is a kind of conceptual trap designed to corner a bug. The suggested tests will find the bug if it has been caught in the trap.
 
 keywords: {formal specification;object-oriented programming;program debugging;program testing;program verification;black box testing;conceptual trap;model-based testing incorporates;program defect-oriented contexts;software bug detection;software defects;software test selection patterns;white box testing;Binary codes;Computer industry;Hardware;Image analysis;Information analysis;Instruments;Internet;Java;Mobile handsets;Software safety},
