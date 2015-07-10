@@ -108,6 +108,12 @@ URL: http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=5982308&isnumber=59
 * Sai Zhang; Jianjun Zhao, "On Identifying Bug Patterns in Aspect-Oriented Programs," Computer Software and Applications Conference, 2007. COMPSAC 2007. 31st Annual International , vol.1, no., pp.431,438, 24-27 July 2007
 doi: 10.1109/COMPSAC.2007.159
 
+_Identification of AOP specific bug patterns based on AspectJ._
+
+_Why use patterns: 1) devs to prevent, 2) testers to test case, 3) maintainers to know the common patterns._
+
+_6 new patterns: infinite loop, Scope of Advice, Multiple Advice Invocation, Unmatched join point, Misuse of getTarget, Introduction interference_
+
 Abstract: Bug patterns are erroneous code idioms or bad coding practices that have been proved fail time and time again. They mainly arise from the misunderstanding of language features, the use of erroneous design patterns or simple mistakes sharing the common behaviors. Aspect-oriented programming (AOP) is a new technique to separate the cross-cutting concerns for improving modularity in software design and implementation. However, there is no effective debugging technique for aspect-oriented programs until now and none of the prior researches focused on the identification of bug patterns in aspect-oriented programs. In this paper, we present six bug patterns in AspectJprogramming language and show the corresponding example for each bug pattern to help to illustrate the symptoms of these patterns. We take this as the first step to provide an underlying basis on testing and debugging of AspectJ programs.
 keywords: {object-oriented programming;program debugging;aspect-oriented programming;bug pattern identification;cross-cutting concern;erroneous code idioms;software design;Computer bugs;Computer languages;Computer science;Java;Pattern classification;Programming profession;Software debugging;Software maintenance;Software quality;Software testing},
 URL: http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=4291035&isnumber=4290963
@@ -121,6 +127,10 @@ URL: http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=4591539&isnumber=45
 
 * Aranda, J.; Venolia, G., "The secret life of bugs: Going past the errors and omissions in software repositories," Software Engineering, 2009. ICSE 2009. IEEE 31st International Conference on , vol., no., pp.298,308, 16-24 May 2009
 doi: 10.1109/ICSE.2009.5070530
+
+_case study showing bugs cannot be extracted only from source code. Levels of data extraction about bugs: automated analysis of bug records, automated analysis of conversations, human sense-making, direct accounts of the history by participants. At each level the information diverges due to bad data, missing data, people. heuristics don't follow about time, frequency of communication. In the survey, the people marked as “owners” of the bug were driving its resolution only in 34% of the time. In 11% they had nothing to do with the bug._
+
+_They identified coordination patterns. Impacts: tools: require an active owner, search for bugs, awareness by social network among people. Researchers: using only automation may be faulty._
 
 Abstract: Every bug has a story behind it. The people that discover and resolve it need to coordinate, to get information from documents, tools, or other people, and to navigate through issues of accountability, ownership, and organizational structure. This paper reports on a field study of coordination activities around bug fixing that used a combination of case study research and a survey of software professionals. Results show that the histories of even simple bugs are strongly dependent on social, organizational, and technical knowledge that cannot be solely extracted through automation of electronic repositories, and that such automation provides incomplete and often erroneous accounts of coordination. The paper uses rich bug histories and survey results to identify common bug fixing coordination patterns and to provide implications for tool designers and researchers of coordination in software development.
 
@@ -531,3 +541,24 @@ __Followed based on other paper__
 Software defect information, including links between bugs and committed changes, plays an important role in software maintenance such as measuring quality and predicting defects. Usually, the links are automatically mined from change logs and bug reports using heuristics such as searching for specific keywords and bug IDs in change logs. However, the accuracy of these heuristics depends on the quality of change logs. Bird et al. found that there are many missing links due to the absence of bug references in change logs. They also found that the missing links lead to biased defect information, and it affects defect prediction performance. We manually inspected the explicit links, which have explicit bug IDs in change logs and observed that the links exhibit certain features. Based on our observation, we developed an automatic link recovery algorithm, ReLink, which automatically learns criteria of features from explicit links to recover missing links. We applied ReLink to three open source projects. ReLink reliably identified links with 89% precision and 78% recall on average, while the traditional heuristics alone achieve 91% precision and 64% recall. We also evaluated the impact of recovered links on software maintainability measurement and defect prediction, and found the results of ReLink yields significantly better accuracy than those of traditional heuristics.
 
 _3 projects, 89% precision, 78% recall. impacts: % of bug fixing changes, % of buggy files and bug prediction, Mean time to fix._
+
+* Bug Patterns in Java (Book)
+
+The Rogue Tile
+Null Pointers Everywhere!
+The Dangling Composite
+The Null Flag
+The Double Descent
+The Liar View
+Saboteur Data
+The Broken Dispatch
+The Impostor Type
+The Split Cleaner
+The Fictitious Implementation
+The Orphaned Thread
+The Run-On Initialization
+
+Bug
+An aspect of program behavior that does not match the specification.
+Bug pattern
+A recurring relationship between signaled errors and underlying bugs in a program. Experts apply these patterns to new situations and reason about them more effectively. In particular, they can disregard irrelevant details more quickly and focus on what's important.
