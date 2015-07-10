@@ -98,6 +98,9 @@ URL: http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6416837&isnumber=64
 
 * Ko-Li Cheng; Ching-Pao Chang; Chih-Ping Chu, "Software fault detection using program patterns," Software Engineering and Service Science (ICSESS), 2011 IEEE 2nd International Conference on , vol., no., pp.278,281, 15-17 July 2011
 doi: 10.1109/ICSESS.2011.5982308
+
+_Finds defect-prone code segment from source codes and displays on a GUI. Does not discuss about patterns of bugs_
+
 Abstract: Effective detection of software faults is an important activity of software development process. The main difficulty of detecting software fault is finding faults in a large and complex software system. In this paper, we propose an approach that applies program patterns to detect and locate software fault so that programmer can fix bug and increase software quality. The advantage of the proposed approach is that the defect-prone code segments can be detected. To facilitate the programmer to detect program bugs, this approach also includes a Graphic User Interface to locate the defect-prone code segments.
 keywords: {program debugging;software fault tolerance;software quality;complex software system;defect-prone code segments;graphic user interface;program bug detection;program patterns;software development process;software fault detection;software quality;Association rules;Computer bugs;Programming;Software engineering;Software quality;Defect Prediction;Program pattern;Program segement},
 URL: http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=5982308&isnumber=5982227
