@@ -148,6 +148,13 @@ URL: http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6405281&isnumber=64
 
 * Steff, M.; Russo, B., "Co-evolution of logical couplings and commits for defect estimation," Mining Software Repositories (MSR), 2012 9th IEEE Working Conference on , vol., no., pp.213,216, 2-3 June 2012
 doi: 10.1109/MSR.2012.6224283
+
+_A graph is created with each node representing a commit. Two commits (nodes) are connected with an edge if they change the same file. The edge is labelled with the file name. to test the hypotheses: The history of a commit as conveyed by its files is correlated to defects, and Topological properties of the commit graph are correlated
+to fault-proneness of files._
+
+_1060 defects from Spring project, 432 commits as bug fixing, 147 changes more than one file. the greater the number of changed files, the greater the number of detects in a commit history. roughly half of all non-isolated
+bug-fixing commits occur in proximity of another nonisolated bug-fixing commit, i.e. at most two steps removed in the graph_
+
 Abstract: Logical couplings between files in the commit history of a software repository are instances of files being changed together. The evolution of couplings over commits' history has been used for the localization and prediction of software defects in software reliability. Couplings have been represented in class graphs and change histories on the class-level have been used to identify defective modules. Our new approach inverts this perspective and constructs graphs of ordered commits coupled by common changed classes. These graphs, thus, represent the co-evolution of commits, structured by the change patterns among classes. We believe that co-evolutionary graphs are a promising new instrument for detecting defective software structures. As a first result, we have been able to correlate the history of logical couplings to the history of defects for every commit in the graph and to identify sub-structures of bug-fixing commits over sub-structures of normal commits.
 keywords: {graph theory;program debugging;software reliability;bug-fixing commit substructure identification;co-evolutionary graphs;commit co-evolution;defect estimation;defective module identification;defective software structure detection;logical coupling co-evolution;normal commit substructure;ordered commit graphs;software defect localization;software defect prediction;software reliability;software repository;Correlation;Couplings;Estimation;History;Instruments;Software;Syntactics;change coupling;commit graphs;commit history;defects},
 URL: http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6224283&isnumber=6224266
