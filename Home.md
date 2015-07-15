@@ -219,6 +219,18 @@ keywords: {program debugging;public domain software;regression analysis;bug fixe
 URL: http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6755360&isnumber=6755170
 
 * Osman, H.; Lungu, M.; Nierstrasz, O., "Mining frequent bug-fix code changes," Software Maintenance, Reengineering and Reverse Engineering (CSMR-WCRE), 2014 Software Evolution Week - IEEE Conference on , vol., no., pp.343,347, 3-6 Feb. 2014
+
+_P2_
+
+_ we mine the change history of 717 open source projects to extract bug-fix patterns. commits are found with reference to the word fix. before and after to extract code change. letters to T, numbers to 0, from >>> to _
+
+_Our analysis includes 717 Java software projects and 190,821 code changes corresponding to 94,534 bug-fix commits
+in total_
+
+_manual extraction of patterns. 53% fixes 1 line, 73% < 4 lines of code. 40% of the fixes are recurrent._
+
+_patterns: null checks (5,172 instances, 348 projects), missing method invocation (2,409/288), Wrong Name (724, 161), Undue Invocation (186/70) _
+
 doi: 10.1109/CSMR-WCRE.2014.6747191
 Abstract: Detecting bugs as early as possible plays an important role in ensuring software quality before shipping. We argue that mining previous bug fixes can produce good knowledge about why bugs happen and how they are fixed. In this paper, we mine the change history of 717 open source projects to extract bug-fix patterns. We also manually inspect many of the bugs we found to get insights into the contexts and reasons behind those bugs. For instance, we found out that missing null checks and missing initializations are very recurrent and we believe that they can be automatically detected and fixed.
 keywords: {data mining;program debugging;public domain software;software quality;bug-fix pattern;bugs detection;mining frequent bug-fix code changes;null checks;open source projects;software quality;Cloning;Computer bugs;Data mining;History;Java;Software;Software engineering},
