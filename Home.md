@@ -213,6 +213,11 @@ keywords: {Java;program debugging;program diagnostics;software tools;Java;automa
 URL: http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=4539552&isnumber=4539517
 
 * Chaturvedi, K.K.; Bedi, P.; Misra, S.; Singh, V.B., "An Empirical Validation of the Complexity of Code Changes and Bugs in Predicting the Release Time of Open Source Software," Computational Science and Engineering (CSE), 2013 IEEE 16th International Conference on , vol., no., pp.1201,1206, 3-5 Dec. 2013
+
+_P2_
+
+_not related to bug patterns_
+
 doi: 10.1109/CSE.2013.201
 Abstract: With the increasing popularity of open source software, the changes in source code are inevitable. These changes in code are due to feature enhancement, new feature introduction and bug repair or fixed. It is important to note that these changes can be quantified by using entropy based measures. The pattern of bug fixing scenario with complexity of code change is responsible for the next release as these changes will cover the number of requirements and fixes. In this paper, we are proposing a method to predict the next release problem based on the complexity of code change and bugs fixed. We applied multiple linear regression to predict the time of the next release of the product and measured the performance using different residual statistics, goodness of fit curve and R2. We observed from the results of multiple linear regression that the predicted value of release time is fitting well with the observed value of number of months for the next release.
 keywords: {program debugging;public domain software;regression analysis;bug fixed;bug repair;bugs complexity;code changes complexity;feature enhancement;feature introduction;multiple linear regression;open source software;Complexity theory;Computer bugs;History;Linear regression;Maintenance engineering;Open source software;bug repositories;complexity of code change;next release time;open source software;software configuration management repositories},
@@ -238,6 +243,11 @@ URL: http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6747191&isnumber=67
 
 * Tian Jiang; Lin Tan; Sunghun Kim, "Personalized defect prediction," Automated Software Engineering (ASE), 2013 IEEE/ACM 28th International Conference on , vol., no., pp.279,289, 11-15 Nov. 2013
 doi: 10.1109/ASE.2013.6693087
+
+_P2_
+_bug prediction based on developer profile, finds 155 more bugs (55 o-> 210)_
+
+_Found that the buggy change patterns are different for each developer meaning each developer. results show that analyzing each change based on the developer patterns can predict better since the same change made by different developers may be buggy/clean based on individual history of similar changes._
 
 Abstract: Many defect prediction techniques have been proposed. While they often take the author of the code into consideration, none of these techniques build a separate prediction model for each developer. Different developers have different coding styles, commit frequencies, and experience levels, causing different defect patterns. When the defects of different developers are combined, such differences are obscured, hurting prediction performance. This paper proposes personalized defect prediction-building a separate prediction model for each developer to predict software defects. As a proof of concept, we apply our personalized defect prediction to classify defects at the file change level. We evaluate our personalized change classification technique on six large software projects written in C and Java-the Linux kernel, PostgreSQL, Xorg, Eclipse, Lucene and Jackrabbit. Our personalized approach can discover up to 155 more bugs than the traditional change classification (210 versus 55) if developers inspect the top 20% lines of code that are predicted buggy. In addition, our approach improves the F1-score by 0.01-0.06 compared to the traditional change classification.
 keywords: {Java;Linux;program compilers;C software projects;Eclipse;Jackrabbit;Linux kernel;Lucene;PostgreSQL;Xorg;coding styles;commit frequencies;different defect patterns;experience levels;java software projects;personalized defect prediction;separate prediction model;software defect prediction;Computer bugs;Feature extraction;Mars;Predictive models;Syntactics;Training;Vectors;Change classification;machine learning;personalized defect prediction;software reliability},
