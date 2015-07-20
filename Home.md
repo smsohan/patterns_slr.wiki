@@ -274,7 +274,7 @@ URL: http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=5306296&isnumber=53
 
 _P3_
 
-_DOM calls that return NULL are caught automatically._
+_6 patterns of JS bugs_
 
 doi: 10.1109/ESEM.2013.18
 Abstract: Context: Client-side JavaScript is widely used in web applications to improve user-interactivity and minimize client-server communications. Unfortunately, web applications are prone to JavaScript faults. While prior studies have demonstrated the prevalence of these faults, no attempts have been made to determine their root causes and consequences. Objective: The goal of our study is to understand the root causes and impact of JavaScript faults and how the results can impact JavaScript programmers, testers and tool developers. Method: We perform an empirical study of 317 bug reports from 12 bug repositories. The bug reports are thoroughly examined to classify and extract information about the fault's cause (the error) and consequence (the failure and impact). Result: The majority (65%) of JavaScript faults are DOM-related, meaning they are caused by faulty interactions of the JavaScript code with the Document Object Model (DOM). Further, 80% of the highest impact JavaScript faults are DOM-related. Finally, most JavaScript faults originate from programmer mistakes committed in the JavaScript code itself, as opposed to other web application components such as the server-side or HTML code. Conclusion: Given the prevalence of DOM-related faults, JavaScript programmers need development tools that can help them reason about the DOM. Also, testers should prioritize detection of DOM-related faults as most high impact faults belong to this category. Finally, developers can use the error patterns we found to design more powerful static analysis tools for JavaScript.
@@ -283,6 +283,12 @@ URL: http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6681338&isnumber=66
 
 * Limsettho, N.; Hata, H.; Monden, A.; Matsumoto, K., "Automatic Unsupervised Bug Report Categorization," Empirical Software Engineering in Practice (IWESEP), 2014 6th International Workshop on , vol., no., pp.7,12, 12-13 Nov. 2014
 doi: 10.1109/IWESEP.2014.8
+
+_p3_
+
+_bug reports converted to clusters based on text similarity. each cluster is tagged with a meaningful name using NLP_
+
+
 Abstract: Background: Information in bug reports is implicit and therefore difficult to comprehend. To extract its meaning, some processes are required. Categorizing bug reports is a technique that can help in this regard. It can be used to help in the bug reports management or to understand the underlying structure of the desired project. However, most researches in this area are focusing on a supervised learning approach that still requires a lot of human afford to prepare a training data. Aims: Our aim is to develop an automated framework than can categorize bug reports, according to their hidden characteristics and structures, without the needed for training data. Method: We solve this problem using clustering, unsupervised learning approach. It can automatically group bug reports together based on their textual similarity. We also propose a novel method to label each group with meaningful and representative names. Results: Experiment results show that our framework can achieve performance comparable to the supervised learning approaches. We also show that our labeling process can label each cluster with representative names according to its characteristic. Conclusion: Our framework could be used as an automated categorization system that can be applied without prior knowledge or as an automated labeling suggestion system.
 keywords: {pattern clustering;program debugging;string matching;text analysis;unsupervised learning;automatic unsupervised bug report categorization;clustering;labeling process;textual similarity;unsupervised learning;Accuracy;Equations;Labeling;Logistics;Mathematical model;Supervised learning;Vectors;automated bug report categorization;cluster labeling;clustering;topic modeling},
 URL: http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6976015&isnumber=6976005
