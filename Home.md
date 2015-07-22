@@ -1,3 +1,16 @@
+summarize definition of patterns
+techniques used to detect patterns
+automated vs manual
+impact of patterns -> how it was reported
+
+Table
+Papers manual machine impact
+
+Evidence
+Open sourced
+closed source
+
+
 # Software Bug Patterns
 
 ## IEEExplore
