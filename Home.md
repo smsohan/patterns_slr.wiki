@@ -678,3 +678,20 @@ pages={31-40},
 abstract={Java Script is a scripting language that plays a prominent role in modern web applications today. It is dynamic, loosely typed, and asynchronous. In addition, it is extensively used to interact with the DOM at runtime. All these characteristics make Java Script code error-prone and challenging to debug. Java Script fault localization is currently a tedious and mainly manual task. Despite these challenges, the problem has received very limited attention from the research community. We propose an automated technique to localize Java Script faults based on dynamic analysis of the web application, tracing, and backward slicing of Java Script code. Our fault localization approach is implemented in an open source tool called Auto Lox. The results of our empirical evaluation indicate that (1) DOM-related errors are prominent in web applications, i.e., they form at least 79% of reported Java Script bugs, (2) our approach is capable of automatically localizing DOM-related Java Script errors with a high degree of accuracy (over 90%) and no false-positives, and (3) our approach is capable of isolating Java Script errors in a production web application, viz., Tumbler.}, 
 keywords={Java;Web services;authoring languages;client-server systems;fault location;program debugging;program slicing;public domain software;software fault tolerance;AUTOFLOX;DOM;automatic fault localization;client-side JavaScript;code error prone;debugging;document object model;dynamic analysis;modern Web application;open source tool;scripting language;HTML;Instruments;Manuals;Null value;Runtime;Semantics;Document Object Model (DOM);Java Script;dynamic slicing;fault localization}, 
 doi={10.1109/ICST.2012.83},}
+
+
+* The Google FindBugs Fixit
+
+More than 700 engineers ran FindBugs from dozens of
+offices, and 282 of them reviewed almost 4,000 issues. There
+were over 10,000 reviews, and most issues (58%) received
+more than 1 review. Many of the scariest issues received
+more than 10 reviews each. Engineers submitted changes
+that made more than 1,000 of the issues go away. Engineers
+filed more than 1,700 bug reports, and 640 of these had
+fixed status by the time we stopped collecting data on June
+25, 2009. In
+addition, over 77% of reviews were Must Fix and Should
+Fix classifications, and 87% of reviewed issues received at
+least one fix recommendation. But we were surprised that
+few of the issues actually caused noticeable problems in production.
